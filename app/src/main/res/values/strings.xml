@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SpendPulse</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_add_expense">Log</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_customize">Customize</string>
+    <string name="fab_quick_log">Quick Log Expense</string>
+    <string name="weekly_budget_title">Weekly Budget Pulse</string>
+    <string name="remaining_label">Remaining</string>
+    <string name="over_budget_label">Over Budget</string>
+    <string name="spent_of_target">Spent of weekly target</string>
+    <string name="daily_average_label">Daily Avg</string>
+    <string name="vs_last_week_label">Vs Last Week</string>
+    <string name="top_category_label">Top Category</string>
+    <string name="recent_expenses_title">Recent Expenses</string>
+    <string name="empty_ledger_title">Your offline ledger is ready</string>
+    <string name="empty_ledger_subtitle">Log your first expense in 3 seconds to unlock weekly totals, spending trends, and optimization tips.</string>
+    <string name="log_first_expense_cta">Log First Expense</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_json">Export JSON</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="share_report_chooser">Share SpendPulse Report</string>
+</resources>

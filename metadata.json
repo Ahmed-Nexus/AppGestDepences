@@ -1,0 +1,6 @@
+{
+  "name": "SpendPulse",
+  "description": "Offline expense tracker and spending optimizer with Room SQLite storage, customizable categories and fields, weekly/monthly analytics, and CSV/JSON/PDF report exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
